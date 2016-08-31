@@ -1,1 +1,1 @@
-Welcome to the misc wiki!
+Welcome to the lovepocky's wiki!
